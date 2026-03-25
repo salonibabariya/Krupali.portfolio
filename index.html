@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Babariya Krupali Kishorbhai | Horticulture Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+/* ===== CSS VARIABLES ===== */
+:root {
+  --forest:    #1a3a2a;
+  --deep:      #0f2318;
+  --sage:      #4a7c59;
+  --moss:      #6b9e78;
+  --leaf:      #8fbe9f;
+  --mist:      #d4e8d9;
+  --cream:     #f5f0e8;
+  --parchment: #ede5d3;
+  --earth:     #8b6914;
+  --gold:      #c8973a;
+  --warm:      #f2ead8;
+  --white:     #ffffff;
+  --text-dark: #1a2318;
+  --text-mid:  #3d5244;
+  --text-light:#7a9a82;
+  --shadow-sm: 0 2px 12px rgba(15,35,24,0.08);
+  --shadow-md: 0 8px 32px rgba(15,35,24,0.12);
+  --shadow-lg: 0 20px 60px rgba(15,35,24,0.18);
+  --radius:    12px;
+  --transition: 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--sage); border-radius: 3px; }
+
+/* ===== SELECTION ===== */
+::selection { background: var(--leaf); color: var(--forest); }
+
+/* ===== NOISE TEXTURE OVERLAY ===== */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 9999; opacity: 0.4;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1,h2,h3,h4 { font-family: 'Cormorant Garamond', serif; line-height: 1.15; }
+h1 { font-size: clamp(2.8rem, 6vw, 5.5rem); font-weight: 300; }
+h2 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; }
+h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); font-weight: 400; }
+p { font-size: 1rem; font-weight: 300; color: var(--text-mid); }
+
+/* ===== UTILITY ===== */
+.container { max-width: 1180px; margin: 0 auto; padding: 0 2rem; }
+.section-label {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.25em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 0.75rem;
+  display: flex; align-items: center; gap: 0.75rem;
+}
+.section-label::before {
+  content: ''; display: block; width: 32px; height: 1px; background: var(--gold);
+}
+.section-title { color: var(--forest); }
+.section-intro { max-width: 560px; margin-top: 1rem; color: var(--text-mid); font-size: 1.05rem; }
+
+/* ===== REVEAL ANIMATION ===== */
+.reveal {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-left.visible { opacity: 1; transform: translateX(0); }
+.reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+/* ===== NAVBAR ===== */
+#navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 1.4rem 0;
+  transition: var(--transition);
+}
+#navbar.scrolled {
+  background: rgba(15,35,24,0.97);
+  backdrop-filter: blur(16px);
+  padding: 0.9rem 0;
+  box-shadow: 0 2px 24px rgba(0,0,0,0.2);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem; font-weight: 600; color: var(--white);
+  letter-spacing: 0.02em;
+}
+.nav-brand span { color: var(--leaf); }
+.nav-links {
+  display: flex; align-items: center; gap: 2.5rem;
+}
+.nav-links a {
+  font-size: 0.82rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: rgba(255,255,255,0.75);
+  transition: color 0.3s; position: relative;
+}
+.nav-links a::after {
+  content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+  height: 1px; background: var(--leaf);
+  transform: scaleX(0); transform-origin: right;
+  transition: transform 0.3s ease;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--leaf); }
+.nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); transform-origin: left; }
+.nav-toggle {
+  display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px;
+}
+.nav-toggle span {
+  display: block; width: 24px; height: 2px; background: var(--white);
+  transition: var(--transition);
+}
+.nav-toggle.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+.mobile-menu {
+  display: none; position: fixed; inset: 0; background: var(--deep);
+  z-index: 999; flex-direction: column; align-items: center; justify-content: center;
+  gap: 2.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem; font-weight: 300; color: var(--white);
+  transition: color 0.3s;
+}
+.mobile-menu a:hover { color: var(--leaf); }
+
+/* ===== HERO ===== */
+#hero {
+  min-height: 100vh; position: relative;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0; z-index: 0;
+  background:
+    linear-gradient(160deg, rgba(10,28,18,0.82) 0%, rgba(26,58,42,0.68) 45%, rgba(15,35,24,0.88) 100%),
+    url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1800&q=80') center/cover no-repeat;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 70% at 70% 50%, rgba(143,190,159,0.12) 0%, transparent 70%);
+}
+.hero-botanical {
+  position: absolute; right: -60px; bottom: -40px; width: 520px; opacity: 0.08;
+  font-size: 28rem; color: var(--leaf); z-index: 1;
+  font-family: 'Cormorant Garamond', serif; line-height: 1;
+  pointer-events: none; user-select: none;
+}
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center; padding: 8rem 1rem 5rem;
+  max-width: 860px;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  background: rgba(143,190,159,0.15); border: 1px solid rgba(143,190,159,0.3);
+  border-radius: 100px; padding: 0.45rem 1.2rem;
+  font-size: 0.78rem; font-weight: 500; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--leaf); margin-bottom: 2rem;
+}
+.hero-badge i { font-size: 0.7rem; }
+.hero-name {
+  color: var(--white); font-weight: 300; margin-bottom: 0.4rem;
+  text-shadow: 0 4px 32px rgba(0,0,0,0.4);
+}
+.hero-name em { font-style: italic; color: var(--leaf); }
+.hero-title {
+  font-family: 'Jost', sans-serif;
+  font-size: clamp(0.85rem, 1.8vw, 1.05rem);
+  font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase;
+  color: rgba(255,255,255,0.6); margin-bottom: 1.8rem;
+}
+.hero-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.5rem); font-weight: 300; font-style: italic;
+  color: rgba(255,255,255,0.75); max-width: 560px; margin: 0 auto 3rem;
+  line-height: 1.6;
+}
+.hero-ctas { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  background: var(--sage); color: var(--white);
+  padding: 0.9rem 2.2rem; border-radius: 4px;
+  font-size: 0.85rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+  transition: var(--transition); border: 1px solid transparent;
+}
+.btn-primary:hover { background: var(--moss); transform: translateY(-2px); box-shadow: 0 12px 32px rgba(74,124,89,0.35); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  border: 1px solid rgba(255,255,255,0.4); color: var(--white);
+  padding: 0.9rem 2.2rem; border-radius: 4px;
+  font-size: 0.85rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+  transition: var(--transition); background: transparent;
+}
+.btn-outline:hover { border-color: var(--leaf); color: var(--leaf); transform: translateY(-2px); }
+.hero-scroll {
+  position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem; z-index: 2;
+}
+.hero-scroll span {
+  font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.scroll-line {
+  width: 1px; height: 50px; background: linear-gradient(to bottom, rgba(255,255,255,0.4), transparent);
+  animation: scrollPulse 2s ease infinite;
+}
+@keyframes scrollPulse {
+  0%,100% { opacity: 0.4; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.1); }
+}
+.hero-stats {
+  position: absolute; bottom: 3.5rem; right: 3rem; z-index: 2;
+  display: flex; flex-direction: column; gap: 1.5rem;
+}
+.stat-item { text-align: right; }
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem; font-weight: 300; color: var(--white); line-height: 1;
+}
+.stat-label {
+  font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+}
+
+/* ===== SECTION COMMON ===== */
+section { padding: 7rem 0; }
+section:nth-child(even) { background: var(--warm); }
+
+/* ===== ABOUT ===== */
+#about { background: var(--parchment); padding: 7rem 0; }
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1.1fr; gap: 5rem; align-items: center;
+  margin-top: 4rem;
+}
+.about-image-wrap { position: relative; }
+.about-image-frame {
+  position: relative; border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.about-image-frame img {
+  width: 100%; height: 480px; object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.about-image-frame:hover img { transform: scale(1.04); }
+.about-image-accent {
+  position: absolute; bottom: -20px; right: -20px;
+  width: 120px; height: 120px; border-radius: var(--radius);
+  background: var(--sage); z-index: -1; opacity: 0.5;
+}
+.about-image-badge {
+  position: absolute; top: 1.5rem; left: -1.5rem;
+  background: var(--forest); color: var(--white);
+  padding: 1rem 1.4rem; border-radius: var(--radius);
+  box-shadow: var(--shadow-md); text-align: center;
+}
+.about-image-badge .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem; font-weight: 600; color: var(--leaf); display: block;
+}
+.about-image-badge .lbl {
+  font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.6);
+}
+.about-text p { margin-bottom: 1.2rem; font-size: 1.05rem; line-height: 1.85; }
+.about-highlights {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem;
+}
+.highlight-item {
+  display: flex; align-items: flex-start; gap: 0.75rem;
+  padding: 1rem; background: var(--cream); border-radius: var(--radius);
+  border: 1px solid rgba(106,158,120,0.2);
+}
+.highlight-item i { color: var(--sage); font-size: 1.1rem; margin-top: 2px; }
+.highlight-item p { font-size: 0.88rem; margin: 0; color: var(--text-mid); }
+
+/* ===== EDUCATION ===== */
+#education { background: var(--cream); }
+.edu-timeline {
+  position: relative; margin-top: 4rem; padding-left: 2rem;
+}
+.edu-timeline::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--sage), var(--leaf), transparent);
+}
+.edu-item {
+  position: relative; margin-bottom: 3.5rem; padding-left: 2.5rem;
+}
+.edu-item::before {
+  content: ''; position: absolute; left: -2.4rem; top: 0.5rem;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--sage); border: 3px solid var(--cream);
+  box-shadow: 0 0 0 3px var(--sage);
+}
+.edu-item:last-child { margin-bottom: 0; }
+.edu-card {
+  background: var(--white); border-radius: var(--radius);
+  padding: 2rem 2.4rem; box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(106,158,120,0.15);
+  transition: var(--transition);
+}
+.edu-card:hover { box-shadow: var(--shadow-md); transform: translateX(6px); }
+.edu-year {
+  display: inline-block;
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--gold);
+  background: rgba(200,151,58,0.1); padding: 0.3rem 0.9rem;
+  border-radius: 100px; margin-bottom: 0.8rem;
+}
+.edu-card h3 { color: var(--forest); margin-bottom: 0.3rem; }
+.edu-card .institution {
+  font-size: 0.9rem; color: var(--text-light); font-weight: 400;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.edu-card .institution i { color: var(--sage); }
+.edu-card .desc {
+  margin-top: 0.8rem; font-size: 0.95rem; color: var(--text-mid);
+}
+
+/* ===== EXPERIENCE ===== */
+#experience { background: var(--warm); }
+.exp-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem; margin-top: 4rem;
+}
+.exp-card {
+  background: var(--white); border-radius: var(--radius);
+  padding: 2.2rem; box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(106,158,120,0.15);
+  transition: var(--transition); position: relative; overflow: hidden;
+}
+.exp-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--sage), var(--leaf));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.exp-card:hover { box-shadow: var(--shadow-md); transform: translateY(-6px); }
+.exp-card:hover::before { transform: scaleX(1); }
+.exp-icon-wrap {
+  width: 54px; height: 54px; border-radius: 14px;
+  background: linear-gradient(135deg, var(--forest), var(--sage));
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.4rem;
+}
+.exp-icon-wrap i { color: var(--white); font-size: 1.3rem; }
+.exp-duration {
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--gold);
+  background: rgba(200,151,58,0.1); padding: 0.25rem 0.75rem;
+  border-radius: 100px; display: inline-block; margin-bottom: 0.7rem;
+}
+.exp-card h3 { color: var(--forest); margin-bottom: 0.5rem; font-size: 1.2rem; }
+.exp-card .org { font-size: 0.88rem; color: var(--text-light); margin-bottom: 1rem; }
+.exp-card ul { padding: 0; }
+.exp-card ul li {
+  font-size: 0.9rem; color: var(--text-mid); padding: 0.35rem 0;
+  border-bottom: 1px solid var(--mist);
+  display: flex; align-items: flex-start; gap: 0.6rem;
+}
+.exp-card ul li:last-child { border-bottom: none; }
+.exp-card ul li::before {
+  content: '→'; color: var(--sage); font-size: 0.8rem; flex-shrink: 0; margin-top: 2px;
+}
+
+/* ===== SKILLS ===== */
+#skills { background: var(--forest); color: var(--white); }
+#skills .section-label { color: var(--leaf); }
+#skills .section-label::before { background: var(--leaf); }
+#skills .section-title { color: var(--white); }
+#skills .section-intro { color: rgba(255,255,255,0.6); }
+.skills-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem;
+  margin-top: 4rem;
+}
+.skill-item { }
+.skill-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 0.6rem;
+}
+.skill-name { font-size: 0.9rem; font-weight: 500; letter-spacing: 0.05em; color: rgba(255,255,255,0.85); }
+.skill-pct { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--leaf); }
+.skill-track {
+  height: 5px; background: rgba(255,255,255,0.1); border-radius: 100px; overflow: hidden;
+}
+.skill-fill {
+  height: 100%; border-radius: 100px;
+  background: linear-gradient(90deg, var(--sage), var(--leaf));
+  width: 0; transition: width 1.2s cubic-bezier(0.4,0,0.2,1);
+}
+.skills-extras {
+  margin-top: 4rem; display: flex; flex-wrap: wrap; gap: 0.75rem;
+}
+.skill-tag {
+  padding: 0.55rem 1.3rem; border: 1px solid rgba(143,190,159,0.3);
+  border-radius: 100px; font-size: 0.82rem; color: rgba(255,255,255,0.7);
+  transition: var(--transition);
+}
+.skill-tag:hover { border-color: var(--leaf); color: var(--leaf); transform: translateY(-2px); }
+
+/* ===== ACHIEVEMENTS ===== */
+#achievements { background: var(--parchment); }
+.ach-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.8rem; margin-top: 4rem;
+}
+.ach-card {
+  background: var(--white); border-radius: var(--radius); padding: 2rem 2.2rem;
+  box-shadow: var(--shadow-sm); border: 1px solid rgba(106,158,120,0.15);
+  transition: var(--transition);
+}
+.ach-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.ach-icon {
+  width: 48px; height: 48px; border-radius: 12px;
+  background: var(--mist); display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.ach-icon i { color: var(--forest); font-size: 1.2rem; }
+.ach-card h3 { color: var(--forest); font-size: 1.1rem; margin-bottom: 0.6rem; }
+.ach-card p { font-size: 0.9rem; margin-bottom: 0; }
+.ach-list { margin-top: 0.8rem; padding: 0; }
+.ach-list li {
+  font-size: 0.88rem; color: var(--text-mid); padding: 0.3rem 0;
+  border-bottom: 1px solid var(--mist);
+  display: flex; gap: 0.5rem; align-items: flex-start;
+}
+.ach-list li:last-child { border-bottom: none; }
+.ach-list li i { color: var(--sage); font-size: 0.75rem; margin-top: 4px; flex-shrink: 0; }
+
+/* ===== PROJECTS ===== */
+#projects { background: var(--cream); }
+.proj-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem; margin-top: 4rem;
+}
+.proj-card {
+  border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow-sm); background: var(--white);
+  transition: var(--transition);
+}
+.proj-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-6px); }
+.proj-img {
+  height: 200px; position: relative; overflow: hidden;
+  background: linear-gradient(135deg, var(--forest), var(--sage));
+  display: flex; align-items: center; justify-content: center;
+}
+.proj-img i { font-size: 4rem; color: rgba(255,255,255,0.25); }
+.proj-img-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent, rgba(10,28,18,0.6));
+}
+.proj-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.proj-card:hover .proj-img img { transform: scale(1.06); }
+.proj-body { padding: 1.8rem; }
+.proj-tag {
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--sage);
+  background: rgba(74,124,89,0.1); padding: 0.25rem 0.75rem;
+  border-radius: 100px; display: inline-block; margin-bottom: 0.8rem;
+}
+.proj-body h3 { color: var(--forest); margin-bottom: 0.5rem; font-size: 1.15rem; }
+.proj-body p { font-size: 0.9rem; margin-bottom: 0; }
+
+/* ===== CONTACT ===== */
+#contact { background: var(--deep); color: var(--white); }
+#contact .section-label { color: var(--leaf); }
+#contact .section-label::before { background: var(--leaf); }
+#contact .section-title { color: var(--white); }
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1.3fr; gap: 5rem;
+  margin-top: 4rem;
+}
+.contact-info { }
+.contact-info p { color: rgba(255,255,255,0.6); font-size: 1.05rem; margin-bottom: 2.5rem; }
+.contact-items { display: flex; flex-direction: column; gap: 1.4rem; }
+.contact-item { display: flex; align-items: center; gap: 1.2rem; }
+.contact-item-icon {
+  width: 46px; height: 46px; border-radius: 12px;
+  background: rgba(143,190,159,0.1); border: 1px solid rgba(143,190,159,0.2);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.contact-item-icon i { color: var(--leaf); font-size: 1rem; }
+.contact-item-text .lbl {
+  font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: rgba(255,255,255,0.35); margin-bottom: 0.1rem;
+}
+.contact-item-text .val { font-size: 0.95rem; color: rgba(255,255,255,0.8); }
+.social-links { display: flex; gap: 0.8rem; margin-top: 2.5rem; }
+.social-link {
+  width: 42px; height: 42px; border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.6); font-size: 0.95rem;
+  transition: var(--transition);
+}
+.social-link:hover { background: var(--sage); border-color: var(--sage); color: var(--white); transform: translateY(-3px); }
+.contact-form-wrap {
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius); padding: 2.5rem;
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.form-group { margin-bottom: 1.2rem; }
+.form-group label {
+  display: block; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: rgba(255,255,255,0.45); margin-bottom: 0.5rem;
+}
+.form-group input, .form-group textarea, .form-group select {
+  width: 100%; background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 6px; padding: 0.85rem 1.1rem;
+  font-family: 'Jost', sans-serif; font-size: 0.95rem;
+  color: var(--white); transition: border-color 0.3s;
+  outline: none;
+}
+.form-group input::placeholder, .form-group textarea::placeholder {
+  color: rgba(255,255,255,0.25);
+}
+.form-group input:focus, .form-group textarea:focus {
+  border-color: var(--leaf);
+}
+.form-group textarea { resize: vertical; min-height: 120px; }
+.btn-send {
+  width: 100%; background: var(--sage); color: var(--white);
+  border: none; padding: 1rem; border-radius: 6px; cursor: pointer;
+  font-family: 'Jost', sans-serif; font-size: 0.88rem;
+  font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase;
+  display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+  transition: var(--transition);
+}
+.btn-send:hover { background: var(--moss); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(74,124,89,0.4); }
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--deep); border-top: 1px solid rgba(255,255,255,0.06);
+  padding: 2rem 0; text-align: center;
+}
+footer p {
+  font-size: 0.82rem; color: rgba(255,255,255,0.3);
+  letter-spacing: 0.05em; margin: 0;
+}
+footer span { color: var(--leaf); }
+
+/* ===== SCROLL TO TOP ===== */
+#scrollTop {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 500;
+  width: 46px; height: 46px; border-radius: 12px;
+  background: var(--sage); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; cursor: pointer;
+  box-shadow: 0 4px 20px rgba(74,124,89,0.4);
+  transition: var(--transition);
+  opacity: 0; pointer-events: none;
+}
+#scrollTop.show { opacity: 1; pointer-events: all; }
+#scrollTop:hover { background: var(--forest); transform: translateY(-3px); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-image-wrap { max-width: 480px; margin: 0 auto; }
+  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .skills-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-stats { display: none; }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: flex; }
+  section { padding: 5rem 0; }
+  .about-highlights { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  h1 { font-size: 2.8rem; }
+  .hero-content { padding: 7rem 1rem 4rem; }
+}
+@media (max-width: 480px) {
+  .container { padding: 0 1.2rem; }
+  .exp-grid { grid-template-columns: 1fr; }
+  .ach-grid { grid-template-columns: 1fr; }
+  .proj-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-brand">Krupali Babariya </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#education" class="mobile-link">Education</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#achievements" class="mobile-link">Achievements</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-botanical">🌿</div>
+  <div class="hero-content">
+    <div class="hero-badge reveal"><i class="fas fa-seedling"></i> Horticulture Professional</div>
+    <h1 class="hero-name reveal">Babariya Krupali</h1>
+    <p class="hero-title reveal">Agriculture Specialist &nbsp;·&nbsp; Landscaping & Gardening Enthusiast &nbsp;·&nbsp; Field Consultant</p>
+    <p class="hero-tagline reveal">"<p class="hero-tagline">
+Blending agriculture expertise with practical gardening and landscaping to create sustainable and productive green spaces.
+</p>"</p>
+    <div class="hero-ctas reveal">
+      <a href="#projects" class="btn-primary"><i class="fas fa-leaf"></i> View My Work</a>
+      <a href="#contact" class="btn-outline"><i class="fas fa-envelope"></i> Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item reveal">
+      <div class="stat-num">5+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num">M.Sc.</div>
+      <div class="stat-label">Horticulture</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num">B.Sc.</div>
+      <div class="stat-label">Horticulture</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num">4</div>
+      <div class="stat-label">Roles Held</div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-image-frame">
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=700&q=80" alt="Agriculture Field Work"/>
+        </div>
+        <div class="about-image-accent"></div>
+        <div class="about-image-badge">
+          <span class="num"></span>
+          <span class="lbl">Agri Consultant</span>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <div class="section-label">Who I Am</div>
+        <h2 class="section-title">Passionate About<br>Sustainable Agriculture</h2>
+        <p style="margin-top:1.5rem;">I am a dedicated horticulture professional holding an M.Sc. in Horticulture from Junagadh Agricultural University. My career spans training, field facilitation, consultancy, and rural development — always driven by a deep conviction that agriculture is the backbone of sustainable societies.</p>
+        <p>With hands-on experience across diverse agricultural contexts, I bring together scientific knowledge and practical field insight to support farmers, communities, and agricultural programs. I believe in empowering people through education and data-driven approaches to modern horticulture.</p>
+        <p>My journey has taken me from university research plots to remote rural communities, where I have designed training curricula, coordinated field operations, collected and analyzed agricultural data, and supported holistic rural development initiatives.</p>
+        <p>I also have hands-on exposure to gardening and landscaping practices, including plant selection, nursery management, and maintaining healthy green spaces. I am passionate about creating sustainable and visually appealing landscapes that support environmental balance.</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><i class="fas fa-graduation-cap"></i><p>Agricultural Training & Knowledge Transfer</p></div>
+          <div class="highlight-item"><i class="fas fa-seedling"></i><p>Capacity Building & Farmer Training</p></div>
+          <div class="highlight-item"><i class="fas fa-chalkboard-teacher"></i><p>Practical Training & Field Guidance</p></div>
+          <div class="highlight-item"><i class="fas fa-map-marked-alt"></i><p>Skill Development & Training Expertise</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Academic Background</div>
+      <h2 class="section-title">Education & <br>Academic Formation</h2>
+      <p class="section-intro">A strong scientific foundation in horticulture and agricultural sciences, built through academic excellence and consistent performance.</p>
+    </div>
+
+    <div class="edu-timeline">
+
+      <!-- M.Sc -->
+      <div class="edu-item reveal">
+        <div class="edu-card">
+          <span class="edu-year">2018 – 2020</span>
+          <h3>M.Sc. Horticulture</h3>
+          <div class="institution"><i class="fas fa-university"></i> Junagadh Agricultural University, Junagadh</div>
+          <p class="desc">Specialized in crop science, post-harvest management, and sustainable horticulture. Successfully completed with a CGPA of 7.95, demonstrating strong academic performance and practical field knowledge.</p>
+        </div>
+      </div>
+
+      <!-- B.Sc -->
+      <div class="edu-item reveal">
+        <div class="edu-card">
+          <span class="edu-year">2015 – 2018</span>
+          <h3>B.Sc. (Hons.) Horticulture</h3>
+          <div class="institution"><i class="fas fa-university"></i> Junagadh Agricultural University, Junagadh</div>
+         <p class="desc">Studied plant science, soil management, irrigation, and crop production. Completed with distinction and a CGPA of 8.04, reflecting strong academic foundation and subject understanding.</p>
+        </div>
+      </div>
+
+      <!-- HSC -->
+      <div class="edu-item reveal">
+        <div class="edu-card">
+          <span class="edu-year">2014</span>
+          <h3>Higher Secondary Certificate (HSC)</h3>
+          <div class="institution"><i class="fas fa-school"></i> Gujarat Board</div>
+          <p class="desc">Completed Higher Secondary education with 83.01%, focusing on science subjects and building a strong academic base.</p>
+        </div>
+      </div>
+
+      <!-- SSC -->
+      <div class="edu-item reveal">
+        <div class="edu-card">
+          <span class="edu-year">2012</span>
+          <h3>Secondary School Certificate (SSC)</h3>
+          <div class="institution"><i class="fas fa-school"></i> Gujarat Board</div>
+          <p class="desc">Completed Secondary education with 95.43%, demonstrating strong academic performance and consistency.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Career Journey</div>
+      <h2 class="section-title">Professional<br>Experience</h2>
+      <p class="section-intro">Diverse roles bridging education, field operations, and agricultural consultancy to drive meaningful impact on the ground.</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-icon-wrap"><i class="fas fa-laptop"></i></div>
+        <span class="exp-duration">2020 – 2021</span>
+        <h3>Computer Trainer</h3>
+        <p class="org"><i class="fas fa-building" style="color:var(--text-light);font-size:0.8rem;"></i> Government Training Center</p>
+        <ul>
+          <li>Trained students in MS Office, data entry & digital skills</li>
+          <li>Designed structured course modules for beginner learners</li>
+          <li>Maintained attendance records and performance reports</li>
+          <li>Provided one-on-one support and practical lab sessions</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon-wrap"><i class="fas fa-tractor"></i></div>
+        <span class="exp-duration">2021 – 2022</span>
+        <h3>Vocational Trainer (Agriculture)</h3>
+        <p class="org"><i class="fas fa-building" style="color:var(--text-light);font-size:0.8rem;"></i> Agricultural Training Institute</p>
+        <ul>
+          <li>Delivered agricultural vocational training to rural youth</li>
+          <li>Covered crop management, soil health & irrigation</li>
+          <li>Organized hands-on demonstration plots</li>
+          <li>Facilitated exposure visits to model farms</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon-wrap"><i class="fas fa-users"></i></div>
+        <span class="exp-duration">2022 – 2023</span>
+        <h3>Field Facilitator & Co-ordinator</h3>
+        <p class="org"><i class="fas fa-building" style="color:var(--text-light);font-size:0.8rem;"></i> Rural Development NGO</p>
+        <ul>
+          <li>Coordinated field operations across multiple villages</li>
+          <li>Facilitated farmer group meetings and FPO activities</li>
+          <li>Monitored progress indicators and project KPIs</li>
+          <li>Compiled field data and submitted periodic reports</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon-wrap"><i class="fas fa-chart-line"></i></div>
+        <span class="exp-duration">2023 – Present</span>
+        <h3>Field Consultant</h3>
+        <p class="org"><i class="fas fa-building" style="color:var(--text-light);font-size:0.8rem;"></i> Agriculture Consultancy Firm</p>
+        <ul>
+          <li>Provided expert advisory on horticulture best practices</li>
+          <li>Supported farmers with crop planning & pest management</li>
+          <li>Conducted soil and water quality assessments</li>
+          <li>Developed customized agri-business recommendations</li><li>Provided basic support in gardening practices and plant care for local environments</li>
+          <li>Assisted in small-scale landscaping planning and maintenance activities</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Core Competencies</div>
+      <h2 class="section-title">Skills &<br>Expertise</h2>
+      <p class="section-intro">A well-rounded combination of technical agricultural knowledge, digital proficiency, and strong interpersonal capabilities.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name"><i class="fas fa-file-excel" style="margin-right:0.5rem;color:var(--leaf);"></i>MS Office & Computer Skills</span>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-track"><div class="skill-fill" data-pct="88"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name"><i class="fas fa-seedling" style="margin-right:0.5rem;color:var(--leaf);"></i>Agriculture Knowledge</span>
+          <span class="skill-pct">95%</span>
+        </div>
+        <div class="skill-track"><div class="skill-fill" data-pct="95"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name"><i class="fas fa-database" style="margin-right:0.5rem;color:var(--leaf);"></i>Data Management</span>
+          <span class="skill-pct">82%</span>
+        </div>
+        <div class="skill-track"><div class="skill-fill" data-pct="82"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name"><i class="fas fa-chalkboard-teacher" style="margin-right:0.5rem;color:var(--leaf);"></i>Teaching & Training</span>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-track"><div class="skill-fill" data-pct="90"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name"><i class="fas fa-comments" style="margin-right:0.5rem;color:var(--leaf);"></i>Communication</span>
+          <span class="skill-pct">87%</span>
+        </div>
+        <div class="skill-track"><div class="skill-fill" data-pct="87"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <span class="skill-name"><i class="fas fa-tasks" style="margin-right:0.5rem;color:var(--leaf);"></i>Field Coordination</span>
+          <span class="skill-pct">92%</span>
+        </div>
+        <div class="skill-track"><div class="skill-fill" data-pct="92"></div></div>
+      </div>
+    </div>
+    <div class="skills-extras reveal">
+      <span class="skill-tag">Crop Management</span>
+      <span class="skill-tag">Soil Science</span>
+      <span class="skill-tag">Irrigation Planning</span>
+      <span class="skill-tag">Post-Harvest Tech</span>
+      <span class="skill-tag">Floriculture</span>
+      <span class="skill-tag">Olericulture</span>
+      <span class="skill-tag">Pomology</span>
+      <span class="skill-tag">Rural Development</span>
+      <span class="skill-tag">Report Writing</span>
+      <span class="skill-tag">Farmer Training</span>
+      <span class="skill-tag">Data Entry</span>
+      <span class="skill-tag">Research Methods</span>
+      <span class="skill-tag">Gardening</span>
+      <span class="skill-tag">Landscaping</span>
+      <span class="skill-tag">Plant Care</span>
+      <span class="skill-tag">Nursery Management</span>
+    </div>
+  </div>
+</section>
+<!-- ===== ACHIEVEMENTS ===== -->
+<section id="achievements">
+  <div class="container">
+    
+    <div class="reveal">
+      <div class="se
+      ction-label">Recognition & Growth</div>
+      <h2 class="section-title">Achievements &<br>Milestones</h2>
+      <p class="section-intro">
+        Continuous learning, professional development, and meaningful contributions in agriculture.
+      </p>
+    </div>
+
+    <div class="ach-grid">
+
+      <!-- 1 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-seedling ach-icon"></i>
+        <h4>RHWE Program</h4>
+        <p>Completed 6-month Rural Horticulture Work Experience with field exposure.</p>
+      </div>
+
+      <!-- 2 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-users ach-icon"></i>
+        <h4>Life Skills Training</h4>
+        <p>Developed communication, teamwork, and personal growth skills.</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-laptop ach-icon"></i>
+        <h4>CCC Certified</h4>
+        <p>Skilled in MS Office, data entry, internet, and email communication.</p>
+      </div>
+
+      <!-- 4 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-leaf ach-icon"></i>
+        <h4>Sustainable Agriculture</h4>
+        <p>Seminar at NAU on sustainable farming and resource management.</p>
+      </div>
+
+      <!-- 5 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-microscope ach-icon"></i>
+        <h4>Science & Tech Seminar</h4>
+        <p>Learned modern agricultural technologies and innovations.</p>
+      </div>
+
+      <!-- 6 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-chart-line ach-icon"></i>
+        <h4>Farmers Income Workshop</h4>
+        <p>Focused on strategies for increasing farmers’ productivity and income.</p>
+      </div>
+
+      <!-- 7 -->
+      <div class="ach-card reveal">
+        <i class="fas fa-star ach-icon"></i>
+        <h4>Success Key Seminar</h4>
+        <p>Attended seminar on career growth, motivation, and personal success.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Field Work & Projects</div>
+      <h2 class="section-title">Practical Work &<br>Field Activities</h2>
+      <p class="section-intro">Real-world agricultural and landscaping projects combining field experience, plant management, and sustainable practices.</p>
+    </div>
+
+    <div class="proj-grid">
+
+      <!-- Project 1 -->
+      <div class="proj-card reveal">
+        <div class="proj-img" style="background:linear-gradient(135deg,#1a3a2a,#4a7c59);">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&q=80" alt="Field Monitoring"/>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag">Field Operations</span>
+          <h3>Crop Monitoring & Assessment</h3>
+          <p>Systematic monitoring of vegetable and fruit crops across demonstration plots — recording growth parameters, pest incidence, soil health indicators, and yield data for program impact evaluation.</p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="proj-card reveal">
+        <div class="proj-img" style="background:linear-gradient(135deg,#2a3a1a,#6b9e78);">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80" alt="Farmer Training"/>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag">Training & Education</span>
+          <h3>Farmer Training Programs</h3>
+          <p>Designed and delivered agriculture training modules for smallholder farmers on integrated crop management, water conservation, and market-oriented horticulture practices in Gujarati and Hindi.</p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="proj-card reveal">
+        <div class="proj-img" style="background:linear-gradient(135deg,#3a2a0f,#8b6914);">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=600&q=80" alt="Data Collection"/>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag">Data & Analytics</span>
+          <h3>Agricultural Data Collection</h3>
+          <p>Coordinated structured primary data collection from farm households — household surveys, crop calendars, input-output records — and compiled findings into analytical reports.</p>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="proj-card reveal">
+        <div class="proj-img" style="background:linear-gradient(135deg,#0f2318,#4a7c59);">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="Rural Development"/>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag">Rural Development</span>
+          <h3>Rural Horticulture Initiative</h3>
+          <p>Supported horticulture programs including nursery setup, kitchen garden promotion, and linking farmers with government schemes.</p>
+        </div>
+      </div>
+
+      <!-- ⭐ NEW PROJECT (Landscaping - Simple & Realistic) -->
+      <div class="proj-card reveal">
+        <div class="proj-img" style="background:linear-gradient(135deg,#1a3a2a,#6b9e78);">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600&q=80" alt="Gardening"/>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <span class="proj-tag">Gardening & Landscaping</span>
+          <h3>Basic Garden Development & Maintenance</h3>
+          <p>Assisted in small-scale gardening activities including plant selection, basic landscape arrangement, and maintenance of green spaces with focus on healthy plant growth and sustainability.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Let's Connect</div>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p>Whether you're looking for an experienced horticulture trainer, field consultant, or agriculture specialist — I'd love to connect and explore how we can create meaningful impact together.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Email</div>
+              <div class="val">krupalibabariya12@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Phone</div>
+              <div class="val">+91 75758 51121</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Location</div>
+              <div class="val">Amreli, India</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Education</div>
+              <div class="val">M.Sc. Horticulture | B.Sc. Horticulture</div>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Your first name"/>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Your last name"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="your@email.com"/>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="How can I help you?"/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell me about your project, opportunity, or enquiry…"></textarea>
+        </div>
+        <button class="btn-send"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <p>© 2026 <span>  |  Krupali Babariya </span>| Horticulture Professional | Gujarat, India</p>
+  </div>
+</footer>
+
+<!-- ===== SCROLL TO TOP ===== -->
+<div id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// ── Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+  document.getElementById('scrollTop').classList.toggle('show', window.scrollY > 400);
+});
+
+// ── Active nav link
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 120) current = s.getAttribute('id');
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+});
+
+// ── Mobile menu
+const navToggle = document.getElementById('navToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+navToggle.addEventListener('click', () => {
+  navToggle.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+document.querySelectorAll('.mobile-link').forEach(link => {
+  link.addEventListener('click', () => {
+    navToggle.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+// ── Scroll to top
+document.getElementById('scrollTop').addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// ── Reveal on scroll (IntersectionObserver)
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.12 });
+revealEls.forEach(el => observer.observe(el));
+
+// ── Skill bars animate on scroll
+const skillObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+        const pct = bar.getAttribute('data-pct');
+        setTimeout(() => { bar.style.width = pct + '%'; }, 200);
+      });
+      skillObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+const skillsSection = document.getElementById('skills');
+if (skillsSection) skillObserver.observe(skillsSection);
+
+// ── Hero reveal stagger
+document.querySelectorAll('#hero .reveal').forEach((el, i) => {
+  setTimeout(() => el.classList.add('visible'), 300 + i * 180);
+});
+
+// ── Smooth scroll for all anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// ── Contact form submit feedback
+document.querySelector('.btn-send').addEventListener('click', function() {
+  this.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+  this.style.background = 'var(--moss)';
+  setTimeout(() => {
+    this.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+    this.style.background = '';
+  }, 3000);
+});
+</script>
+</body>
+</html>
